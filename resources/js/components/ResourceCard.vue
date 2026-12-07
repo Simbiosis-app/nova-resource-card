@@ -93,11 +93,8 @@ export default {
       headingTitle: "&nbsp;"
     }
   },
-  mounted() {
-    this.getResources()
-    console.log('props resources', this.$page.props.novaConfig.resources)
-  },
   methods: {
+    initializeFilters() {},
     getAuthorizationToRelate() {
       return false
     },
